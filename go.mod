@@ -7,7 +7,7 @@ require (
 	github.com/coreos/ignition/v2 v2.24.0
 	github.com/go-logr/logr v1.4.3
 	github.com/golang/mock v1.6.0
-	github.com/nutanix-cloud-native/prism-go-client v0.5.4
+	github.com/nutanix-cloud-native/prism-go-client v0.5.5
 	github.com/onsi/ginkgo/v2 v2.27.2
 	github.com/onsi/gomega v1.38.2
 	github.com/openshift/api v0.0.0-20251106190826-ebe535b08719
